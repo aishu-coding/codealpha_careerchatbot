@@ -1,0 +1,62 @@
+[
+    {
+        "question": "What is artificial intelligence?",
+        "answer": "Artificial Intelligence is a branch of computer science that enables machines to perform tasks that normally require human intelligence."
+    },
+    {
+        "question": "How can I become a software developer?",
+        "answer": "Learn programming languages like Python, Java or C++, practice problem solving, build projects and learn software development tools."
+    },
+    {
+        "question": "What skills are required to become an AI engineer?",
+        "answer": "Learn Python, mathematics, machine learning, deep learning and AI frameworks such as TensorFlow and PyTorch."
+    },
+    {
+        "question": "What is data science?",
+        "answer": "Data science involves collecting, analysing and interpreting data to discover useful information and support decision making."
+    },
+    {
+        "question": "What programming language should beginners learn?",
+        "answer": "Python is a good starting language because it has simple syntax and is widely used in AI, data science and software development."
+    },
+    {
+        "question": "How can I prepare for technical interviews?",
+        "answer": "Practice programming problems, understand data structures and algorithms, revise core computer science subjects and work on projects."
+    },
+    {
+        "question": "What is cybersecurity?",
+        "answer": "Cybersecurity is the practice of protecting computers, networks and digital information from cyber threats and unauthorised access."
+    },
+    {
+        "question": "How can I find internships?",
+        "answer": "Explore company career pages, internship platforms, LinkedIn and college placement opportunities. Prepare a good resume and portfolio."
+    },
+    {
+        "question": "What is machine learning?",
+        "answer": "Machine learning is a branch of AI that allows computers to learn patterns from data and make predictions or decisions."
+    },
+    {
+        "question": "How can I build a good resume?",
+        "answer": "Include your education, technical skills, projects, internships, achievements and contact information. Keep it clear and well organised."
+    },
+    {
+        "question": "What are the career options after computer science?",
+        "answer": "Career options include software developer, AI engineer, data scientist, cybersecurity analyst, cloud engineer and web developer."
+    },
+    {
+        "question": "What is deep learning?",
+        "answer": "Deep learning is a subset of machine learning that uses neural networks with multiple layers to learn complex patterns."
+    },
+    {
+        "question": "What is an internship?",
+        "answer": "An internship is a practical learning opportunity that helps students gain industry experience and develop professional skills."
+    },
+    {
+        "question": "How can I pursue higher studies abroad?",
+        "answer": "Research universities and courses, check admission requirements, prepare for required language tests, explore scholarships and organise your applications."
+    },
+    {
+        "question": "What is cloud computing?",
+        "answer": "Cloud computing provides computing services such as storage, servers and software over the internet."
+    }
+]
